@@ -1,0 +1,84 @@
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+}
+
+.units {
+    display: flex;
+    align-items: center;
+    width: 90px;
+    height: auto;
+    padding: 5px 8px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.units span {
+    margin: 0px 6px;
+    color: #E6E8F5;
+}
+
+.units img {
+    margin: 0px 2px;
+}
+
+.units:hover {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+
+  .nav {
+    padding: 15px 20px;   /* reduce side spacing */
+  }
+
+  .nav img {
+    height: 28px;         /* slightly smaller logo */
+  }
+
+  .units {
+    width: auto;
+    padding: 6px 10px;
+    border-radius: 8px;
+  }
+
+  .units span {
+    font-size: 13px;
+  }
+
+  .units img {
+    width: 14px;
+    height: 14px;
+  }
+
+}
+
+
+
+
+
+
+@media (max-width: 480px) {
+
+  .nav {
+    padding: 12px 15px;
+  }
+
+  .units span {
+    display: none;  /* hide "Units" text to save space */
+  }
+  .main-heading{
+  font-size: 18px;
+}
+
+}

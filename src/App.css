@@ -1,0 +1,17 @@
+html,body{
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: 'Poppins', sans-serif;
+}
+body{
+    background: #0A0F2C;
+}
+
+.main-heading {
+    color: #FFFFFF;
+    font-size: clamp(24px, 5vw, 44px);
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-align: center;
+}
