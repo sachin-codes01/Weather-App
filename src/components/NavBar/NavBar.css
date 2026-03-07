@@ -39,11 +39,11 @@
 @media (max-width: 768px) {
 
   .nav {
-    padding: 15px 20px;   /* reduce side spacing */
+    padding: 15px 20px;
   }
 
   .nav img {
-    height: 28px;         /* slightly smaller logo */
+    height: 28px;
   }
 
   .units {
@@ -75,7 +75,7 @@
   }
 
   .units span {
-    display: none;  /* hide "Units" text to save space */
+    display: none;
   }
   .main-heading{
   font-size: 18px;

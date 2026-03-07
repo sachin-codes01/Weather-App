@@ -34,19 +34,11 @@ const API = ({ setWeaterData }) => {
     <div className="search-wrapper">
       <div className="input-container">
         <img src="/images/icon-search.svg" alt="search" className="search-icon" />
-        <input
-          type="text"
-          placeholder="Search for a city..."
-          className="search-box"
-          value={city}
-          onChange={(e) => setCity(e.target.value)}
-          onKeyDown={(e) => e.key === "Enter" && handleSearch()}
-        />
+        <input type="text" placeholder="Search for a city..." className="search-box"
+          value={city} onChange={(e) => setCity(e.target.value)}
+          onKeyDown={(e) => e.key === "Enter" && handleSearch()}/>
       </div>
-
-      <button className="search-btn" onClick={handleSearch}>
-        Search
-      </button>
+      <button className="search-btn" onClick={handleSearch}>Search</button>
     </div>
   );
 };
