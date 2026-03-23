@@ -1,16 +1,106 @@
-# React + Vite
+# 🌤️ Weather App (React)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive **Weather App** built using **React** and the **WeatherAPI**.  
+This project demonstrates **API integration, multi-day forecasting, hourly breakdowns, skeleton loading states, and dynamic UI rendering** in a real-world React application.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 📸 Screenshot
 
-## React Compiler
+![Weather App Screenshot](public/Weather%20App.png)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🚀 Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* 🔍 **Search any city** worldwide to get live weather data
+* 📅 **7-day forecast** with daily highs, lows, and rain probability
+* 🕐 **Hourly breakdown** with temperature and rain chance (drag to scroll)
+* 🌡️ Displays **current temperature**, feels-like, humidity, UV index, wind speed, and precipitation
+* 🌅 Shows **sunrise & sunset** times for any selected day
+* ⏳ **Skeleton loading UI** while data is being fetched
+* ❌ **"Not Found" error state** with a return button for invalid city searches
+* 📍 Defaults to **India** on initial load
+* ⚡ Smooth, responsive, and interactive UI
+
+---
+
+## 🛠️ Technologies Used
+
+* React
+* JavaScript (ES6+)
+* CSS3
+* HTML5
+* WeatherAPI (`weatherapi.com`)
+* Vite (build tool)
+
+---
+
+## 📂 Project Structure
+
+```
+Weather_App/
+│
+├── public/
+│   └── Weather App.png
+├── src/
+│   ├── components/
+│   │   ├── ApiCalling/
+│   │   │   └── ApiCalling.jsx
+│   │   ├── Loading/
+│   │   │   ├── Loading.jsx
+│   │   │   └── Loading.css
+│   │   ├── SearchBar/
+│   │   │   ├── SearchBar.jsx
+│   │   │   └── SearchBar.css
+│   │   └── WeatherCard/
+│   │       ├── WeatherCard.jsx
+│   │       └── WeatherCard.css
+│   ├── App.jsx
+│   ├── App.css
+│   └── main.jsx
+│
+├── .env
+├── index.html
+└── package.json
+```
+
+---
+
+## ▶️ Run the Project
+
+```bash
+npm install
+npm run dev
+```
+
+---
+
+## 🔑 Environment Variables
+
+Create a `.env` file in the root of your project and add your WeatherAPI key:
+
+```
+VITE_WEATHER_API_KEY=your_api_key_here
+```
+
+Get your free API key at [https://www.weatherapi.com](https://www.weatherapi.com)
+
+---
+
+## 💡 Key Concepts Used
+
+* React Hooks (**useState, useEffect, useRef**)
+* Async/Await & Fetch API
+* Environment Variables with **Vite (`import.meta.env`)**
+* Skeleton Loading State
+* Conditional Rendering & Error Handling
+* Component-based Architecture
+* Drag-to-scroll Hourly UI
+
+---
+
+## 👨‍💻 Author
+
+Sachin  
+[https://github.com/sachin-codes01](https://github.com/sachin-codes01)

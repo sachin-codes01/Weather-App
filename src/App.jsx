@@ -1,20 +1,32 @@
 import { useState } from 'react'
 import './App.css'
-import API from './components/API/API'
-import NavBar from './components/NavBar/NavBar'
-import WeatherBox from './components/WeatherBox/WeatherBox'
+import SearchBar from './components/SearchBar/SearchBar'
+import ApiCalling from './components/ApiCalling/ApiCalling'
+import WeatherCard from './components/WeatherCard/WeatherCard'
+import Loading from './components/Loading/Loading'
 
 function App() {
-  const[weatherData, setWeaterData] = useState([]);
+  const [getsearch, setGetSearch] = useState('')
+  const [apiData, setGetApiData] = useState(null)
+  const [loading, setLoading] = useState(false)
+  const [notFound, setNotFound] = useState(false)
+
+  const handleApiData = (data) => {
+    if (!data) {
+      setNotFound(true)
+      setGetApiData(null)
+    } else {
+      setNotFound(false)
+      setGetApiData(data)
+    }
+  }
 
   return (
     <>
-      <NavBar />
-      <h1 className="main-heading">
-        How’s the sky looking today?
-      </h1>
-      <API setWeaterData={setWeaterData}/>
-      <WeatherBox weatherData={weatherData} />
+      <SearchBar sendSearch={setGetSearch} notFound={notFound} />
+      <ApiCalling search={getsearch} sendApiData={handleApiData} sendLoading={setLoading} />
+      <Loading loading={loading} />
+      {!loading && (<WeatherCard apiData={apiData} notFound={notFound} searchQuery={getsearch} onReturn={() => setGetSearch('')} />)}
     </>
   )
 }
