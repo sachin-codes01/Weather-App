@@ -1,5 +1,20 @@
 # 🌤️ Weather App (React)
 
+<p align="center">
+  <img src="https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React 19" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white" alt="Redux" />
+  <img src="https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=reactrouter&logoColor=white" alt="React Router" />
+  <img src="https://img.shields.io/badge/Material_UI-007FFF?style=for-the-badge&logo=mui&logoColor=white" alt="Material UI" />
+  <img src="https://img.shields.io/badge/WeatherAPI-0F172A?style=for-the-badge&logo=icloud&logoColor=white" alt="WeatherAPI" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/github/last-commit/sachin-codes01/Weather-App?style=flat-square&color=0f172a" alt="Last commit" />
+  <img src="https://img.shields.io/github/languages/top/sachin-codes01/Weather-App?style=flat-square&color=f7df1e" alt="Top language" />
+  <img src="https://img.shields.io/github/repo-size/sachin-codes01/Weather-App?style=flat-square&color=38bdf8" alt="Repo size" />
+</p>
+
 A modern and responsive **Weather App** built using **React** and the **WeatherAPI**.  
 This project demonstrates **API integration, multi-day forecasting, hourly breakdowns, skeleton loading states, and dynamic UI rendering** in a real-world React application.
 
